@@ -1,0 +1,64 @@
+name: Import verified original site
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-original.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify exact archive files
+        shell: bash
+        run: |
+          set -euo pipefail
+          stage="$(mktemp -d)"
+          mkdir -p "$stage/assets"
+          cat > "$stage/manifest" <<'EOF'
+          f13293a0ec93087cac94829c29044098dc6388f51e3d817c47a2057e1743a50f assets/aimforge-accueil-officiel.webp
+          49ec480c635db91aace790a0fb585774b88826379ff9ec16b19848888d2629b5 assets/aimforge-appareil.png
+          427d6477718b0787bcf01046021e7889639ee65c6bbae2c31cd67477175478be assets/aimforge-edge-fix.png
+          5ae367318d0730bbf40cb41857087574b82b5e5e8c23f746b84fdbf2c2c1ae5f assets/aimforge-sortie.png
+          7f827b10949b59d531bbfb752bc65b35f0fcc3e42d72ff9c9511d84cb0e87eaa assets/aimforge-source-elgato.png
+          c4b9e63c9d72aa874cea6e2ee399800296bd21917b29226ae0f562b31a5b859d assets/elgato-4k-x.webp
+          f2bc7b40c68b5dbfc98bbb371f1603b072974a6be35cf5ec05bf0e50d7c473bf assets/frinkey-p5core.png
+          1d1a2571d609470c6412fd8eb87a7706858d5d01a14d9d06bb29158587912625 assets/hardware-photos.css
+          911b50825a000d1a081dc47311f0989eb1d7d9d5d6e7363482aa019b96b30b5c assets/home.css
+          26efa33264e6565b7689ed4df3f110619e56f3f09b317b50fe0639794530681e assets/nexus-accueil.png
+          ac65e84c812923585aa0bbc39c64a430e5994d8200349956a0193e6135a33b3a assets/nexus.png
+          efa836b8ba3c74b2f3c2eeebfca05e59bd9602e7e4bafc44626da417766810bc assets/ps5-accueil-officiel.jpg
+          73c3c34e136afb3a685744b49cf8d7f0c57041f6133e230558223d1b335789b0 assets/reference-makcu-ps5.png
+          48cd65520e2adc65047d06eaf2d2b40e34d310436d24d82f630186787f48dee8 assets/reference-makcu-xbox-deux-manettes.png
+          5609491fad1b8f420c1ae64faf58ca4e61ece1a240fc7b654563e4ad44a85ebb assets/reference-makcu-xbox-manette-pc.png
+          32503a6306d7c388f236fa1b4e6638c34cf169ed1bb05d6e0d069cf31bf389bc assets/reference-makcu-xbox.png
+          600ae0503a93768a0bf45bd1706b149caba71a3fb09fa4fc8d825a987575808b assets/reference-p5general.png
+          3380e29b6bcc0471a773ff7207a7c1c7170a8cf8f0d8a18a2981d620fbf83989 assets/reference-p5mate.png
+          25c11d81e4eb775064d8f0549c32cb600ae9de39bb1c7347b1f6e4aac1593df9 assets/reference-zen.png
+          3c83f5226a640a452523aa7c68f6e82b56076050814b9a68d51dd07e3d146c8c assets/search.js
+          1a22e04f2f90863ab829f618b0442025021c6882432a1b7a1eca4de66fa0f995 branchement.html
+          b3abfae5cc089da5955dda0d9add740683ab63adfc06006abdcb495187818142 elgato.html
+          14db642441873b20f9497277a800699a6715a3d936bede118ec9e2b2c3f86816 index.html
+          aea83c414e7056f4dc9be941a7360bd5ff62109ef59e46ecebbd3006bfdd985f makcu.html
+          f95e73ad1d709f94af80c9b47916792eb0a2471ec1106453c3c5b99b80db75f5 NEXUS_V11_site_interactif.html
+          EOF
+          while read -r hash path; do
+            if [ -e "$path" ]; then
+              echo "Refusing to overwrite existing file: $path"
+              exit 1
+            fi
+            curl --fail --silent --show-error --max-time 15 --proto '=https' "https://nexus-guides-branchements.olivefloat2.chatgpt.site/$path" -o "$stage/$path"
+            printf '%s  %s\n' "$hash" "$stage/$path" | sha256sum -c -
+          done < "$stage/manifest"
+          while read -r hash path; do
+            mkdir -p "$(dirname "$path")"
+            cp "$stage/$path" "$path"
+            git add -- "$path"
+          done < "$stage/manifest"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Import byte-verified original Nexus site"
+          git push origin HEAD:main
