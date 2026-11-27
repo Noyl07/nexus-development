@@ -1,24 +1,3 @@
-name: Import verified original site
-on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/import-original.yml']
-  workflow_dispatch:
-permissions:
-  contents: write
-jobs:
-  import:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v4
-      - name: Download and verify exact archive files
-        shell: bash
-        run: |
-          set -euo pipefail
-          stage="$(mktemp -d)"
-          mkdir -p "$stage/assets"
-          cat > "$stage/manifest" <<'EOF'
           f13293a0ec93087cac94829c29044098dc6388f51e3d817c47a2057e1743a50f assets/aimforge-accueil-officiel.webp
           49ec480c635db91aace790a0fb585774b88826379ff9ec16b19848888d2629b5 assets/aimforge-appareil.png
           427d6477718b0787bcf01046021e7889639ee65c6bbae2c31cd67477175478be assets/aimforge-edge-fix.png
@@ -46,19 +25,40 @@ jobs:
           f95e73ad1d709f94af80c9b47916792eb0a2471ec1106453c3c5b99b80db75f5 NEXUS_V11_site_interactif.html
           EOF
           while read -r hash path; do
-            if [ -e "$path" ]; then
+ if [ -e "$path" ]; then
               echo "Refusing to overwrite existing file: $path"
               exit 1
             fi
-            curl --fail --silent --show-error --max-time 15 --proto '=https' "https://nexus-guides-branchements.olivefloat2.chatgpt.site/$path" -o "$stage/$path"
-            printf '%s  %s\n' "$hash" "$stage/$path" | sha256sum -c -
-          done < "$stage/manifest"
+ curl --fail --silent --show-error --max-time 15 --proto '=https' "https://nexus-guides-branchements.olivefloat2.chatgpt.site/$path" -o "$stage/$path"
+ if ! printf '%s  %s\n' "$hash" "$stage/$path" | sha256sum -c --status -; then
+ python3 -c 'import hashlib,pathlib,sys; p=pathlib.Path(sys.argv[1]); b=p.read_bytes().replace(b"\r\n",b"\n"); options=(b,b.replace(b"\n",b"\r\n")); match=next((x for x in options if hashlib.sha256(x).hexdigest()==sys.argv[2]),None); assert match is not None, "File content differs beyond line endings"; p.write_bytes(match)' "$stage/$path" "$hash"
+            fi
+ printf '%s  %s\n' "$hash" "$stage/$path" | sha256sum -c -
+          done
           while read -r hash path; do
-            mkdir -p "$(dirname "$path")"
-            cp "$stage/$path" "$path"
-            git add -- "$path"
-          done < "$stage/manifest"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Import byte-verified original Nexus site"
+ mkdir -p "$(dirname "$path")"
+ cp "$stage/$path" "$path"
+ git add -- "$path"
+          done
+ git config user.name "github-actions[bot]"
+ git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+ git commit -m "Import byte-verified original Nexus site"
           git push origin HEAD:main
+      - name: Stage static website
+        run: |
+          mkdir -p /tmp/nexus-pages
+          cp -r assets *.html .nojekyll /tmp/nexus-pages/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/nexus-pages
+  deploy:
+    needs: import
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy verified site
+        id: deployment
+        uses: actions/deploy-pages@v4
