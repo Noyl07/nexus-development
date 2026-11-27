@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111113">
+  <meta name="description" content="Quatre schémas de branchement du MAKCU sur PS5, Xbox ou avec un second PC.">
+  <title>Brancher le MAKCU — NEXUS</title>
+  <link rel="stylesheet" href="assets/home.css">
+  <link rel="stylesheet" href="assets/hardware-photos.css">
+  <script src="assets/search.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="NEXUS — Accueil"><img class="brand-logo" src="assets/nexus.png" alt="" width="32" height="25"> NEXUS</a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="NEXUS_V11_site_interactif.html#/nexus/intro">Guide</a>
+        <a href="index.html#branchements">Branchements</a>
+      </nav>
+      <button class="search-trigger" type="button" data-open-search aria-label="Rechercher dans le portail" aria-haspopup="dialog" hidden>
+        <span class="search-icon" aria-hidden="true"></span><span>Rechercher</span><kbd>Ctrl K</kbd>
+      </button>
+    </div>
+  </header>
+
+  <main class="container" id="contenu">
+    <div class="guide-heading">
+      <a class="breadcrumb" href="index.html#branchements">Tous les branchements</a>
+      <h1>Brancher le <strong>MAKCU</strong></h1>
+      <p>Retrouve les quatre montages MAKCU et les ports à utiliser selon ta console et ta manette.</p>
+    </div>
+
+    <nav class="equipment-nav" aria-label="Guides par appareil">
+      <a href="branchement.html">Titan Two</a>
+      <a href="makcu.html" aria-current="page">MAKCU</a>
+      <a href="elgato.html">Elgato</a>
+    </nav>
+
+    <div class="guide-layout">
+      <nav class="guide-nav" aria-label="Sommaire du guide">
+        <a href="#makcu-ps5">PS5 ou second PC</a>
+        <a href="#makcu-xbox">Xbox · manette sur le MAKCU</a>
+        <a href="#makcu-deux-manettes">Xbox · deux manettes</a>
+        <a href="#makcu-manette-pc">Xbox · manette sur le PC</a>
+      </nav>
+
+      <article class="guide-content" aria-label="Branchements par console">
+        <section id="makcu" class="guide-section">
+          <h2>Choisir ton montage</h2>
+          <p>Dans le menu <strong>Appareil</strong> d’AimForge, les profils console sont <strong>Makcu PS5</strong> et <strong>Makcu Xbox</strong>. Les positions gauche, centre et droite se lisent en regardant les ports du MAKCU de face.</p>
+          <div class="method-list">
+            <details id="makcu-ps5" open>
+              <summary>PS5 ou second PC</summary>
+              <figure class="reference-diagram">
+                <a href="assets/reference-makcu-ps5.png" target="_blank" rel="noopener" aria-label="Agrandir le schéma MAKCU sur PS5 ou second PC (nouvel onglet)">
+                  <img src="assets/reference-makcu-ps5.png" alt="Schéma MAKCU vers PS5 ou second PC, avec manette et clé reliées au PC AimForge." width="1536" height="1024" loading="lazy">
+                </a>
+                <figcaption><a href="assets/reference-makcu-ps5.png" target="_blank" rel="noopener">Agrandir le schéma</a></figcaption>
+              </figure>
+              <details class="wiring-transcript">
+                <summary>Lire les branchements en français</summary>
+                <figure class="wiring">
+                  <figcaption>Liaisons USB</figcaption>
+                  <ul class="wiring-list">
+                    <li class="wire-output">
+                      <span class="wire-device" data-hardware="makcu"><strong>MAKCU</strong><small>USB 1 · gauche</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="ps5"><strong>PS5 ou second PC</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-pc">
+                      <span class="wire-device" data-hardware="makcu"><strong>MAKCU</strong><small>USB 2 · centre</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-input">
+                      <span class="wire-device" data-hardware="dualsense"><strong>Manette de jeu</strong><small>USB</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-accessory">
+                      <span class="wire-device" data-hardware="auth"><strong>Clé d’authentification</strong><small>USB</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                    </li>
+                  </ul>
+                </figure>
+              </details>
+              <p>Le port USB 3 à droite est libre sur ce schéma.</p>
+            </details>
+            <details id="makcu-xbox">
+              <summary>Xbox · manette branchée au MAKCU</summary>
+              <figure class="reference-diagram">
+                <a href="assets/reference-makcu-xbox.png" target="_blank" rel="noopener" aria-label="Agrandir le schéma MAKCU avec manette sur le boîtier (nouvel onglet)">
+                  <img src="assets/reference-makcu-xbox.png" alt="Schéma MAKCU relié à la Xbox et au PC, avec la manette Xbox sur le port droit." width="1536" height="1024" loading="lazy">
+                </a>
+                <figcaption><a href="assets/reference-makcu-xbox.png" target="_blank" rel="noopener">Agrandir le schéma</a></figcaption>
+              </figure>
+              <details class="wiring-transcript">
+                <summary>Lire les branchements en français</summary>
+                <figure class="wiring">
+                  <figcaption>Liaisons USB</figcaption>
+                  <ul class="wiring-list">
+                    <li class="wire-output">
+                      <span class="wire-device" data-hardware="makcu"><strong>MAKCU</strong><small>USB 1 · gauche</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="xbox"><strong>Xbox</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-pc">
+                      <span class="wire-device" data-hardware="makcu"><strong>MAKCU</strong><small>USB 2 · centre</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-input">
+                      <span class="wire-device" data-hardware="makcu"><strong>MAKCU</strong><small>USB 3 · droite</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="xbox-pad"><strong>Manette Xbox</strong><small>USB</small></span>
+                    </li>
+                  </ul>
+                </figure>
+              </details>
+            </details>
+            <details id="makcu-deux-manettes">
+              <summary>Xbox · manette de jeu et manette officielle</summary>
+              <figure class="reference-diagram">
+                <a href="assets/reference-makcu-xbox-deux-manettes.png" target="_blank" rel="noopener" aria-label="Agrandir le schéma MAKCU avec deux manettes (nouvel onglet)">
+                  <img src="assets/reference-makcu-xbox-deux-manettes.png" alt="Schéma MAKCU avec manette Xbox officielle sur le port droit et manette de jeu sur le PC." width="1536" height="1024" loading="lazy">
+                </a>
+                <figcaption><a href="assets/reference-makcu-xbox-deux-manettes.png" target="_blank" rel="noopener">Agrandir le schéma</a></figcaption>
+              </figure>
+              <details class="wiring-transcript">
+                <summary>Lire les branchements en français</summary>
+                <figure class="wiring">
+                  <figcaption>Liaisons USB</figcaption>
+                  <ul class="wiring-list">
+                    <li class="wire-output">
+                      <span class="wire-device" data-hardware="makcu"><strong>MAKCU</strong><small>USB 1 · gauche</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="xbox"><strong>Xbox</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-pc">
+                      <span class="wire-device" data-hardware="makcu"><strong>MAKCU</strong><small>USB 2 · centre</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-accessory">
+                      <span class="wire-device" data-hardware="makcu"><strong>MAKCU</strong><small>USB 3 · droite</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="xbox-pad"><strong>Manette Xbox officielle</strong><small>USB · authentification</small></span>
+                    </li>
+                    <li class="wire-input">
+                      <span class="wire-device" data-hardware="dualsense"><strong>Manette de jeu PS5, PS4 ou générique</strong><small>USB</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                    </li>
+                  </ul>
+                </figure>
+              </details>
+            </details>
+            <details id="makcu-manette-pc">
+              <summary>Xbox · manette branchée au PC</summary>
+              <figure class="reference-diagram">
+                <a href="assets/reference-makcu-xbox-manette-pc.png" target="_blank" rel="noopener" aria-label="Agrandir le schéma MAKCU avec manette sur le PC (nouvel onglet)">
+                  <img src="assets/reference-makcu-xbox-manette-pc.png" alt="Schéma MAKCU relié à la Xbox et au PC, avec la manette Xbox branchée au PC." width="1536" height="1024" loading="lazy">
+                </a>
+                <figcaption><a href="assets/reference-makcu-xbox-manette-pc.png" target="_blank" rel="noopener">Agrandir le schéma</a></figcaption>
+              </figure>
+              <details class="wiring-transcript">
+                <summary>Lire les branchements en français</summary>
+                <figure class="wiring">
+                  <figcaption>Liaisons USB</figcaption>
+                  <ul class="wiring-list">
+                    <li class="wire-output">
+                      <span class="wire-device" data-hardware="makcu"><strong>MAKCU</strong><small>USB 1 · gauche</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="xbox"><strong>Xbox</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-pc">
+                      <span class="wire-device" data-hardware="makcu"><strong>MAKCU</strong><small>USB 2 · centre</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-input">
+                      <span class="wire-device" data-hardware="xbox-pad"><strong>Manette Xbox</strong><small>USB</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                    </li>
+                  </ul>
+                </figure>
+              </details>
+              <p>Le port USB 3 à droite est libre sur ce schéma.</p>
+            </details>
+          </div>
+          <p><a href="https://www.aimforge.co.uk/makcu">MAKCU dans AimForge</a></p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/nexus.png" alt="" width="32" height="25"> NEXUS</a>
+      <span>Portail indépendant</span>
+    </div>
+  </footer>
+
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="search-header">
+      <h2 id="search-title">Rechercher dans le portail</h2>
+      <form method="dialog"><button class="close-search" type="submit" aria-label="Fermer la recherche">×</button></form>
+    </div>
+    <label class="sr-only" for="search-query">Sujet à rechercher</label>
+    <input id="search-query" type="search" placeholder="NEXUS, PS5, Xbox, Edge Fix…" autocomplete="off" autofocus>
+    <p class="search-status" role="status"></p>
+    <ul class="search-results" aria-label="Résultats"></ul>
+  </dialog>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6137644399de82d',t:'MTc5NTgwNjkzMA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6137644399de82d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111113">
+  <meta name="description" content="Branchements Titan Two sur PS5, Xbox Series X|S et Xbox One pour NEXUS.">
+  <title>Brancher le Titan Two sur PS5 ou Xbox — NEXUS</title>
+  <link rel="stylesheet" href="assets/home.css">
+  <link rel="stylesheet" href="assets/hardware-photos.css">
+  <script>
+    (() => {
+      const fragment = location.hash;
+      if (fragment === '#makcu') {
+        location.replace('makcu.html' + fragment);
+      } else if (['#capture', '#schema-elgato', '#aimforge-video', '#hdcp-heading', '#capture-preview-help'].includes(fragment)) {
+        location.replace('elgato.html' + fragment);
+      }
+    })();
+  </script>
+  <script src="assets/search.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="NEXUS — Accueil"><img class="brand-logo" src="assets/nexus.png" alt="" width="32" height="25"> NEXUS</a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="NEXUS_V11_site_interactif.html#/nexus/intro">Guide</a>
+        <a href="index.html#branchements">Branchements</a>
+      </nav>
+      <button class="search-trigger" type="button" data-open-search aria-label="Rechercher dans le portail" aria-haspopup="dialog" hidden>
+        <span class="search-icon" aria-hidden="true"></span><span>Rechercher</span><kbd>Ctrl K</kbd>
+      </button>
+    </div>
+  </header>
+
+  <main class="container" id="contenu">
+    <div class="guide-heading">
+      <a class="breadcrumb" href="index.html#branchements">Tous les branchements</a>
+      <h1>Brancher le <strong>Titan Two</strong></h1>
+      <p>Choisis ta console, vérifie le câblage, puis teste ta manette avant de lancer NEXUS.</p>
+    </div>
+
+    <nav class="equipment-nav" aria-label="Guides par appareil">
+      <a href="branchement.html" aria-current="page">Titan Two</a>
+      <a href="makcu.html">MAKCU</a>
+      <a href="elgato.html">Elgato</a>
+    </nav>
+
+    <div class="guide-layout">
+      <nav class="guide-nav" aria-label="Sommaire du guide">
+        <a href="#preparation">Préparation</a>
+        <a href="#ps5">PlayStation 5</a>
+        <a href="#edge-fix">DualSense Edge</a>
+        <a href="#xbox">Xbox</a>
+        <a href="#depannage">Dépannage</a>
+      </nav>
+
+      <article class="guide-content" aria-label="Branchements par console">
+        <section id="preparation" class="guide-section">
+          <h2>Régler le Titan Two dans AimForge</h2>
+          <ol>
+            <li>Relie le port <strong>PROG</strong> du Titan Two à l’ordinateur avec un câble micro-USB de données.</li>
+            <li>Dans AimForge, ouvre <strong>Appareil</strong>, sélectionne le profil Titan Two utilisé par ton installation (<strong>Titan Two (nouveau)</strong> dans la capture) et vérifie que le statut indique <strong>Prêt</strong>.</li>
+            <li>Dans l’onglet <strong>Installation</strong>, règle <strong>GPC</strong> sur <strong>Manette</strong>. Pour une PS5, <a href="#sortie-ps5">choisis la sortie selon ton adaptateur</a>. Pour une Xbox, sélectionne <strong>Xbox One</strong> ou <strong>Xbox Series X|S</strong>.</li>
+            <li>Vérifie les options de ton montage, puis clique sur <strong>Envoyer vers Titan Two</strong>. Pour une DualSense Edge sur PS5, <a href="#edge-fix">applique Edge Fix</a> avant l’envoi.</li>
+          </ol>
+          <details class="guide-screens">
+            <summary>Voir les menus AimForge</summary>
+            <div class="aimforge-captures">
+              <figure class="edge-capture">
+                <img src="assets/aimforge-appareil.png" alt="Le menu Appareil propose Titan Two (nouveau), Titan Two (ancien), Makcu PS5 et Makcu Xbox, entre autres." width="416" height="365" loading="lazy">
+                <figcaption>Choix de l’appareil</figcaption>
+              </figure>
+              <figure class="edge-capture">
+                <img src="assets/aimforge-sortie.png" alt="Le menu Sortie de l’onglet Installation propose notamment PS4, PS5, Xbox One et Xbox Series X|S." width="408" height="373" loading="lazy">
+                <figcaption>Choix de la sortie console</figcaption>
+              </figure>
+            </div>
+          </details>
+          <p>Pour afficher l’image de ta console sur le PC, <a href="elgato.html#aimforge-video">sélectionne ta carte de capture dans AimForge</a>.</p>
+        </section>
+
+        <section id="ps5" class="guide-section">
+          <h2>PlayStation 5</h2>
+          <p>Dans AimForge, la valeur de <strong>Sortie</strong> dépend de l’adaptateur, même si la console est une PS5.</p>
+          <dl class="output-choices" id="sortie-ps5">
+            <div>
+              <dt>Sortie <strong>PS5</strong></dt>
+              <dd><a href="#p5general">P5General</a> ou <a href="#frinkey">Frinkey P5Core</a></dd>
+            </div>
+            <div>
+              <dt>Sortie <strong>PS4</strong></dt>
+              <dd><a href="#cronus">Cronus Zen</a> ou <a href="#p5mate">P5Mate</a></dd>
+            </div>
+          </dl>
+          <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+            <defs>
+              <g id="titan-ps5-cablage">
+                <!-- Les fenêtres cadrent les photos du matériel dans les visuels de référence. -->
+                <svg x="64" y="22" width="63" height="166" viewBox="767 223 182 475">
+                  <image href="assets/reference-p5mate.png" width="1774" height="2107"/>
+                </svg>
+                <svg id="titan-photo-pc" x="591" y="22" width="147" height="145" viewBox="607 64 396 390">
+                  <image href="assets/reference-makcu-xbox.png" width="1536" height="1024"/>
+                </svg>
+                <svg id="titan-photo-boitier" x="255" y="196" width="290" height="131" viewBox="657 1407 428 194">
+                  <image href="assets/reference-p5mate.png" width="1774" height="2107"/>
+                </svg>
+                <svg id="titan-photo-dualsense" x="194" y="380" width="158" height="111" viewBox="25 415 212 149">
+                  <image href="assets/reference-zen.png" width="1146" height="629"/>
+                </svg>
+                <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <path stroke="#ed8000" stroke-width="8" d="M98 134 H183 Q204 134 218 148 T251 162 H411 Q429 162 429 182 V198"/>
+                  <path stroke="#e23238" stroke-width="8" d="M643 165 V174 Q643 184 633 184 H475 Q463 184 463 196 V198"/>
+                  <path stroke="#0675d4" stroke-width="8" d="M328 323 V348 Q328 359 316 359 H285 Q273 359 273 371 V383"/>
+                  <path stroke="#078654" stroke-width="5" stroke-dasharray="5 8" d="M477 370 L469 333"/>
+                </g>
+                <path fill="#078654" d="m459 341 9-17 13 13z"/>
+                <g fill="#ed8000">
+                  <rect x="94" y="128" width="17" height="12" rx="3"/>
+                  <rect x="423" y="190" width="12" height="11" rx="2"/>
+                </g>
+                <rect x="457" y="190" width="12" height="11" rx="2" fill="#e23238"/>
+                <rect x="321" y="319" width="14" height="11" rx="2" fill="#0675d4"/>
+                <rect x="266" y="378" width="14" height="7" rx="2" fill="#0675d4"/>
+                <g class="titan-devices" text-anchor="middle">
+                  <text x="96" y="215">PS5</text>
+                  <text x="665" y="215">PC AimForge</text>
+                  <text x="400" y="105">Titan Two</text>
+                  <text x="273" y="515">DualSense</text>
+                </g>
+                <g class="titan-ports" text-anchor="middle">
+                  <rect x="286" y="122" width="102" height="29" rx="6" fill="#964900"/>
+                  <text x="337" y="143">OUTPUT</text>
+                  <rect x="490" y="144" width="81" height="29" rx="6" fill="#ac222c"/>
+                  <text x="530" y="165">PROG</text>
+                  <rect x="162" y="317" width="110" height="29" rx="6" fill="#005fa8"/>
+                  <text x="217" y="338">INPUT-A</text>
+                  <rect x="499" y="324" width="110" height="29" rx="6" fill="#006641"/>
+                  <text x="554" y="345">INPUT-B</text>
+                </g>
+                <text x="499" y="377" class="titan-note">Insertion directe</text>
+              </g>
+            </defs>
+          </svg>
+          <div class="method-list">
+            <details id="p5general" open>
+              <summary>P5General · Besavior</summary>
+              <ol>
+                <li>Dans AimForge, sélectionne <strong>PS5</strong> dans <strong>Sortie</strong>.</li>
+                <li>Branche le P5General sur <strong>INPUT-B</strong> et ta manette sur <strong>INPUT-A</strong>.</li>
+                <li>Relie le port <strong>OUTPUT</strong> du Titan Two à un port USB de la PS5.</li>
+              </ol>
+              <figure id="schema-p5general" class="titan-figure">
+                <figcaption>P5General sur PS5</figcaption>
+                <svg class="titan-plan" viewBox="0 0 800 530" role="img" aria-labelledby="p5general-title p5general-description">
+                  <title id="p5general-title">Les quatre branchements du Titan Two</title>
+                  <desc id="p5general-description">À l’arrière, OUTPUT rejoint la PS5 en orange et PROG rejoint le PC en rouge. En façade, la DualSense se branche sur INPUT-A en bleu. La flèche verte indique où insérer directement le P5General sur INPUT-B.</desc>
+                  <use href="#titan-ps5-cablage"/>
+                  <svg x="446" y="370" width="62" height="119" viewBox="596 380 53 105">
+                    <defs>
+                      <clipPath id="p5general-contour">
+                        <path d="M607 381h30v29h10v73h-49v-72l9-1z"/>
+                      </clipPath>
+                    </defs>
+                    <image href="assets/reference-p5general.png" width="1024" height="682" clip-path="url(#p5general-contour)"/>
+                  </svg>
+                  <text x="477" y="515" text-anchor="middle" class="titan-devices">P5General</text>
+                </svg>
+                <dl class="titan-key">
+                  <div><dt>OUTPUT</dt><dd>Vers la PS5</dd></div>
+                  <div><dt>PROG</dt><dd>Vers le PC</dd></div>
+                  <div><dt>INPUT-A</dt><dd>Câble de la DualSense</dd></div>
+                  <div><dt>INPUT-B</dt><dd>Clé P5General à insérer</dd></div>
+                </dl>
+              </figure>
+              <p><a href="assets/reference-p5general.png" target="_blank" rel="noopener">Voir le schéma de référence en grand</a></p>
+              <details class="wiring-transcript">
+                <summary>Lire les branchements en français</summary>
+                <figure class="wiring">
+                  <figcaption>Liaisons USB</figcaption>
+                  <ul class="wiring-list">
+                    <li class="wire-output">
+                      <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>OUTPUT</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="ps5"><strong>PlayStation 5</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-input">
+                      <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>INPUT-A</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="dualsense"><strong>Manette de jeu</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-accessory">
+                      <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>INPUT-B</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="p5general"><strong>P5General</strong><small>Adaptateur USB</small></span>
+                    </li>
+                    <li class="wire-pc">
+                      <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>PROG</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                    </li>
+                  </ul>
+                </figure>
+              </details>
+            </details>
+            <details id="frinkey">
+              <summary>Frinkey P5 · P5Core</summary>
+              <p>Sélectionne <strong>PS5</strong> dans AimForge. Le <strong>P5Core</strong> occupe l’entrée B du Titan Two.</p>
+              <figure class="titan-figure">
+                <figcaption>Frinkey P5Core sur PS5</figcaption>
+                <svg class="titan-plan" viewBox="0 0 800 530" role="img" aria-labelledby="frinkey-title frinkey-description">
+                  <title id="frinkey-title">Les quatre branchements du Titan Two</title>
+                  <desc id="frinkey-description">À l’arrière, OUTPUT rejoint la PS5 en orange et PROG rejoint le PC en rouge. En façade, la DualSense se branche sur INPUT-A en bleu. La flèche verte indique où insérer directement le Frinkey P5Core sur INPUT-B.</desc>
+                  <use href="#titan-ps5-cablage"/>
+                  <image href="assets/frinkey-p5core.png" x="399" y="368" width="110" height="120"/>
+                  <text x="455" y="515" text-anchor="middle" class="titan-devices">Frinkey P5Core</text>
+                </svg>
+                <dl class="titan-key">
+                  <div><dt>OUTPUT</dt><dd>Vers la PS5</dd></div>
+                  <div><dt>PROG</dt><dd>Vers le PC</dd></div>
+                  <div><dt>INPUT-A</dt><dd>Câble de la DualSense</dd></div>
+                  <div><dt>INPUT-B</dt><dd>Clé Frinkey à insérer</dd></div>
+                </dl>
+              </figure>
+              <details class="wiring-transcript">
+                <summary>Lire les branchements en français</summary>
+              <figure class="wiring">
+                <figcaption>Liaisons USB</figcaption>
+                <ul class="wiring-list">
+                  <li class="wire-output">
+                    <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>OUTPUT</small></span>
+                    <span class="wire-cable" aria-hidden="true"></span>
+                    <span class="wire-device" data-hardware="ps5"><strong>PlayStation 5</strong><small>USB</small></span>
+                  </li>
+                  <li class="wire-input">
+                    <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>INPUT-A</small></span>
+                    <span class="wire-cable" aria-hidden="true"></span>
+                    <span class="wire-device" data-hardware="dualsense"><strong>Manette de jeu</strong><small>USB</small></span>
+                  </li>
+                  <li class="wire-accessory">
+                    <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>INPUT-B</small></span>
+                    <span class="wire-cable" aria-hidden="true"></span>
+                    <span class="wire-device" data-hardware="frinkey"><strong>Frinkey P5Core</strong><small>Adaptateur USB</small></span>
+                  </li>
+                  <li class="wire-pc">
+                    <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>PROG</small></span>
+                    <span class="wire-cable" aria-hidden="true"></span>
+                    <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                  </li>
+                </ul>
+              </figure>
+              </details>
+            </details>
+            <details id="p5mate">
+              <summary>P5Mate · Besavior</summary>
+              <p>Dans AimForge, règle <strong>Sortie</strong> sur <strong>PS4</strong>. Branche la manette PS5 sur <strong>INPUT-A</strong> du Titan Two.</p>
+              <figure id="schema-p5mate" class="titan-figure">
+                <figcaption class="titan-caption">P5Mate sur PS5 <span class="titan-setting">AimForge · Sortie <strong>PS4</strong></span></figcaption>
+                <svg class="titan-plan" viewBox="0 0 800 530" role="img" aria-labelledby="p5mate-title p5mate-description">
+                  <title id="p5mate-title">Branchement du Titan Two sur PS5 via le P5Mate</title>
+                  <desc id="p5mate-description">Le câble orange relie OUTPUT à l’entrée du P5Mate. Le câble vert relie la sortie du P5Mate au port USB arrière de la PS5. Le câble rouge relie PROG au PC AimForge et le bleu relie INPUT-A à la DualSense. Dans AimForge, choisis la sortie PS4.</desc>
+                  <svg x="30" y="26" width="62" height="162" viewBox="767 223 182 475">
+                    <image href="assets/reference-p5mate.png" width="1774" height="2107"/>
+                  </svg>
+                  <svg x="197" y="62" width="115" height="119" viewBox="668 840 392 404">
+                    <image href="assets/reference-p5mate.png" width="1774" height="2107"/>
+                  </svg>
+                  <use href="#titan-photo-pc"/>
+                  <use href="#titan-photo-boitier"/>
+                  <use href="#titan-photo-dualsense"/>
+                  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="8">
+                    <path stroke="#078654" d="M82 109 H102 Q114 109 114 97 V74 Q114 60 129 60 H240 Q254 60 254 66"/>
+                    <path stroke="#ed8000" d="M254 178 V183 Q254 194 266 194 H303 Q316 194 316 182 Q316 169 330 169 H414 Q429 169 429 184 V198"/>
+                    <path stroke="#e23238" d="M643 165 V174 Q643 184 633 184 H475 Q463 184 463 196 V198"/>
+                    <path stroke="#0675d4" d="M328 323 V348 Q328 359 316 359 H285 Q273 359 273 371 V383"/>
+                  </g>
+                  <g fill="#078654">
+                    <rect x="78" y="103" width="15" height="12" rx="2"/>
+                    <rect x="248" y="61" width="12" height="9" rx="2"/>
+                  </g>
+                  <g fill="#ed8000">
+                    <rect x="248" y="176" width="12" height="9" rx="2"/>
+                    <rect x="423" y="190" width="12" height="11" rx="2"/>
+                  </g>
+                  <rect x="457" y="190" width="12" height="11" rx="2" fill="#e23238"/>
+                  <rect x="321" y="319" width="14" height="11" rx="2" fill="#0675d4"/>
+                  <rect x="266" y="378" width="14" height="7" rx="2" fill="#0675d4"/>
+                  <g class="titan-devices" text-anchor="middle">
+                    <text x="61" y="215">PS5</text>
+                    <text x="254" y="39">P5Mate</text>
+                    <text x="400" y="118">Titan Two</text>
+                    <text x="665" y="215">PC AimForge</text>
+                    <text x="273" y="515">DualSense</text>
+                  </g>
+                  <g class="titan-ports" text-anchor="middle">
+                    <rect x="88" y="17" width="115" height="29" rx="6" fill="#006641"/>
+                    <text x="145" y="38">USB arrière</text>
+                    <rect x="336" y="130" width="102" height="29" rx="6" fill="#964900"/>
+                    <text x="387" y="151">OUTPUT</text>
+                    <rect x="490" y="144" width="81" height="29" rx="6" fill="#ac222c"/>
+                    <text x="530" y="165">PROG</text>
+                    <rect x="162" y="317" width="110" height="29" rx="6" fill="#005fa8"/>
+                    <text x="217" y="338">INPUT-A</text>
+                  </g>
+                </svg>
+                <dl class="titan-key">
+                  <div><dt>OUTPUT</dt><dd>Titan Two vers l’entrée du P5Mate</dd></div>
+                  <div><dt>PROG</dt><dd>Titan Two vers le PC</dd></div>
+                  <div><dt>INPUT-A</dt><dd>Câble de la DualSense</dd></div>
+                  <div><dt>Sortie P5Mate</dt><dd>Vers le port USB arrière de la PS5</dd></div>
+                </dl>
+              </figure>
+              <details class="wiring-transcript">
+                <summary>Lire les branchements en français</summary>
+                <figure class="wiring">
+                  <figcaption>Montage P5Mate avec une manette PS5</figcaption>
+                  <ul class="wiring-list">
+                    <li class="wire-output">
+                      <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>OUTPUT</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="p5mate"><strong>P5Mate</strong><small>Entrée USB</small></span>
+                    </li>
+                    <li class="wire-output">
+                      <span class="wire-device" data-hardware="p5mate"><strong>P5Mate</strong><small>Sortie</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="ps5"><strong>PlayStation 5</strong><small>USB arrière</small></span>
+                    </li>
+                    <li class="wire-input">
+                      <span class="wire-device" data-hardware="dualsense"><strong>Manette PS5</strong><small>USB</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>INPUT-A</small></span>
+                    </li>
+                    <li class="wire-pc">
+                      <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>PROG</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                    </li>
+                  </ul>
+                </figure>
+              </details>
+              <p><a href="https://www.p5matepro.com/">Branchement P5Mate Pro</a> · <a href="https://www.besavior.com/download.html">Notices par modèle</a></p>
+            </details>
+            <details id="cronus">
+              <summary>Cronus Zen</summary>
+              <p>Pour ce montage avec le Cronus Zen, règle <strong>Sortie</strong> sur <strong>PS4</strong> dans AimForge. Le schéma reprend le montage historique fourni. Cronus indique que l’ancienne méthode « PS5 Bypass » a perdu le support officiel. Son guide actuel décrit la connexion à la PS5 avec le module <strong>Zen LINK</strong>.</p>
+              <figure id="schema-cronus" class="titan-figure">
+                <figcaption class="titan-caption">Cronus Zen sur PS5 · Montage historique <span class="titan-setting">AimForge · Sortie <strong>PS4</strong></span></figcaption>
+                <svg class="titan-plan" viewBox="0 0 800 522" role="img" aria-labelledby="zen-title zen-description">
+                  <title id="zen-title">Brancher les deux manettes avec le Cronus Zen et le Titan Two</title>
+                  <desc id="zen-description">À gauche, le câble violet relie la manette secondaire au port USB latéral du Zen. À droite, le câble bleu relie la manette de jeu au port INPUT-A du Titan Two. Le câble orange va du port OUTPUT du Titan au port avant gauche du Zen. Le Zen rejoint la PS5 en vert et le port PROG du Titan rejoint le PC en rouge.</desc>
+                  <svg x="23" y="17" width="51" height="133" viewBox="767 223 182 475">
+                    <image href="assets/reference-p5mate.png" width="1774" height="2107"/>
+                  </svg>
+                  <svg x="132" y="108" width="117" height="123" viewBox="301 186 197 207">
+                    <image href="assets/reference-zen.png" width="1146" height="629"/>
+                  </svg>
+                  <use href="#titan-photo-boitier"/>
+                  <use href="#titan-photo-pc"/>
+                  <use href="#titan-photo-dualsense" transform="translate(-169 -12)"/>
+                  <use href="#titan-photo-dualsense" transform="translate(266 -12)"/>
+                  <g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+                    <path stroke="#078654" d="M52 101 H72 Q85 101 85 87 V55 Q85 43 99 43 H179 Q192 43 192 56 V109"/>
+                    <path stroke="#ed8000" d="M172 227 V236 Q172 246 184 246 H240 Q254 246 254 232 V190 Q254 175 269 175 H414 Q429 175 429 190 V198"/>
+                    <path stroke="#e23238" d="M643 165 V174 Q643 184 633 184 H475 Q463 184 463 196 V198"/>
+                    <path stroke="#8650ad" d="M104 370 V173 Q104 157 120 157 H134"/>
+                    <path stroke="#0675d4" d="M328 323 V335 Q328 348 341 348 H526 Q539 348 539 361 V370"/>
+                  </g>
+                  <g fill="#078654">
+                    <rect x="47" y="96" width="14" height="10" rx="2"/>
+                    <rect x="186" y="103" width="12" height="9" rx="2"/>
+                  </g>
+                  <g fill="#ed8000">
+                    <rect x="159" y="222" width="24" height="9" rx="2"/>
+                    <rect x="423" y="190" width="12" height="11" rx="2"/>
+                  </g>
+                  <rect x="457" y="190" width="12" height="11" rx="2" fill="#e23238"/>
+                  <g fill="#8650ad">
+                    <rect x="128" y="151" width="9" height="12" rx="2"/>
+                    <rect x="98" y="365" width="12" height="8" rx="2"/>
+                  </g>
+                  <g fill="#0675d4">
+                    <rect x="321" y="319" width="14" height="11" rx="2"/>
+                    <rect x="533" y="365" width="12" height="8" rx="2"/>
+                  </g>
+                  <g class="titan-devices" text-anchor="middle">
+                    <text x="49" y="178">PS5</text>
+                    <text x="264" y="91">Cronus Zen</text>
+                    <text x="400" y="112">Titan Two</text>
+                    <text x="665" y="215">PC AimForge</text>
+                    <text x="117" y="502">Manette secondaire</text>
+                    <text x="539" y="502">Manette de jeu</text>
+                  </g>
+                  <g class="titan-ports" text-anchor="middle">
+                    <rect x="105" y="7" width="96" height="29" rx="6" fill="#006641"/>
+                    <text x="153" y="28">Console</text>
+                    <rect x="331" y="133" width="102" height="29" rx="6" fill="#964900"/>
+                    <text x="382" y="154">OUTPUT</text>
+                    <rect x="490" y="144" width="81" height="29" rx="6" fill="#ac222c"/>
+                    <text x="530" y="165">PROG</text>
+                    <rect x="116" y="270" width="121" height="29" rx="6" fill="#693889"/>
+                    <text x="176" y="291">USB latéral</text>
+                    <rect x="353" y="358" width="110" height="29" rx="6" fill="#005fa8"/>
+                    <text x="408" y="379">INPUT-A</text>
+                  </g>
+                </svg>
+                <dl class="titan-key">
+                  <div><dt>OUTPUT</dt><dd>Titan Two vers le port avant gauche du Zen</dd></div>
+                  <div><dt>PROG</dt><dd>Titan Two vers le PC</dd></div>
+                  <div><dt>INPUT-A</dt><dd>Manette de jeu sur le Titan Two</dd></div>
+                  <div><dt>Console</dt><dd>Cronus Zen vers la PS5</dd></div>
+                  <div class="zen-secondary-key"><dt>USB latéral</dt><dd>Manette secondaire sur le Zen</dd></div>
+                </dl>
+              </figure>
+              <p><a href="assets/reference-zen.png" target="_blank" rel="noopener">Voir le schéma de référence en grand</a></p>
+              <details class="wiring-transcript">
+                <summary>Lire les branchements en français</summary>
+                <figure class="wiring">
+                  <figcaption>Montage historique avec deux manettes</figcaption>
+                  <ul class="wiring-list">
+                    <li class="wire-output">
+                      <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>OUTPUT</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="zen"><strong>Cronus Zen</strong><small>USB avant gauche sur le schéma</small></span>
+                    </li>
+                    <li class="wire-output">
+                      <span class="wire-device" data-hardware="zen"><strong>Cronus Zen</strong><small>Liaison console</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="ps5"><strong>PlayStation 5</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-accessory">
+                      <span class="wire-device" data-hardware="dualsense"><strong>Manette secondaire</strong><small>USB</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="zen"><strong>Cronus Zen</strong><small>USB latéral</small></span>
+                    </li>
+                    <li class="wire-input">
+                      <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>INPUT-A</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="dualsense"><strong>Manette de jeu</strong><small>USB</small></span>
+                    </li>
+                    <li class="wire-pc">
+                      <span class="wire-device" data-hardware="titan"><strong>Titan Two</strong><small>PROG</small></span>
+                      <span class="wire-cable" aria-hidden="true"></span>
+                      <span class="wire-device" data-hardware="pc"><strong>PC AimForge</strong><small>USB</small></span>
+                    </li>
+                  </ul>
+                </figure>
+              </details>
+              <p><a href="https://guide.cronus.support/playstation5">Guide PS5 de Cronus</a></p>
+            </details>
+          </div>
+          <aside class="guide-note" id="edge-fix" aria-labelledby="edge-heading">
+            <h3 id="edge-heading">DualSense Edge</h3>
+            <p>Si tu utilises une DualSense Edge, coche <strong>Appliquer Edge Fix</strong> dans <strong>Appareil › Installation</strong>, puis clique sur <strong>Envoyer vers Titan Two</strong>.</p>
+            <figure class="edge-capture">
+              <img src="assets/aimforge-edge-fix.png" alt="Dans AimForge, la case Appliquer Edge Fix se trouve sous le réglage Sortie dans l’onglet Installation." width="426" height="468" loading="lazy">
+              <figcaption>Emplacement du réglage dans AimForge</figcaption>
+            </figure>
+          </aside>
+        </section>
+
+        <section id="xbox" class="guide-section">
+          <h2>Xbox</h2>
+          <p>Voici le montage filaire avec une manette Xbox officielle correspondant à ta console.</p>
+          <ol>
+            <li>Dans <strong>Appareil › Installation</strong> d’AimForge, règle <strong>Sortie</strong> sur <strong>Xbox One</strong> pour une Xbox One ou sur <strong>Xbox Series X|S</strong> pour une Series X ou Series S. Clique ensuite sur <strong>Envoyer vers Titan Two</strong>.</li>
+            <li>Relie la manette Xbox officielle à <strong>INPUT-B</strong> avec un câble USB de données. Si tu utilises une seconde manette compatible, branche-la sur <strong>INPUT-A</strong>.</li>
+            <li>Relie le port <strong>OUTPUT</strong> du Titan Two à un port USB de la Xbox, puis teste les commandes dans le menu de la console.</li>
+          </ol>
+          <figure id="schema-xbox" class="titan-figure">
+            <figcaption class="titan-caption">Titan Two sur Xbox
+              <span class="titan-setting xbox-settings">
+                <span>Xbox One → Sortie <strong>Xbox One</strong></span>
+                <span>Series X ou S → Sortie <strong>Xbox Series X|S</strong></span>
+              </span>
+            </figcaption>
+            <svg class="titan-plan" viewBox="0 0 800 530" role="img" aria-labelledby="xbox-title xbox-description">
+              <title id="xbox-title">Branchement du Titan Two sur Xbox One et Xbox Series X|S</title>
+              <desc id="xbox-description">Le câble vert relie la manette Xbox officielle à INPUT-B, en façade à droite. OUTPUT rejoint la Xbox en orange et PROG rejoint le PC AimForge en rouge. Le tracé bleu en pointillés indique la liaison facultative entre une seconde manette compatible et INPUT-A.</desc>
+              <svg x="32" y="15" width="134" height="164" viewBox="33 139 378 464">
+                <defs>
+                  <clipPath id="xbox-console-contour">
+                    <path d="M37 196 145 139l266 33v382l-107 2v36l-118 9-149-21z"/>
+                  </clipPath>
+                </defs>
+                <image href="assets/reference-makcu-xbox.png" width="1536" height="1024" clip-path="url(#xbox-console-contour)"/>
+              </svg>
+              <use href="#titan-photo-pc"/>
+              <use href="#titan-photo-boitier"/>
+              <use href="#titan-photo-dualsense" transform="translate(-48 0)"/>
+              <svg x="460" y="377" width="168" height="115" viewBox="1168 241 345 235">
+                <defs>
+                  <clipPath id="xbox-manette-contour">
+                    <path d="M1168 241h345v235h-97l-32-57-15-5h-59l-23 2-47 60h-72z"/>
+                  </clipPath>
+                </defs>
+                <image href="assets/reference-makcu-xbox.png" width="1536" height="1024" clip-path="url(#xbox-manette-contour)"/>
+              </svg>
+              <g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="#ed8000" d="M122 171 V180 Q122 193 136 193 H184 Q196 193 205 182 L217 168 Q226 157 240 157 H413 Q429 157 429 174 V198"/>
+                <path stroke="#e23238" d="M643 165 V174 Q643 184 633 184 H475 Q463 184 463 196 V198"/>
+                <path stroke="#0675d4" stroke-width="6" stroke-dasharray="7 9" d="M328 323 V342 Q328 354 314 354 H239 Q225 354 225 369 V382"/>
+                <path stroke="#078654" d="M469 323 V340 Q469 353 482 353 H532 Q544 353 544 365 V380"/>
+              </g>
+              <rect x="423" y="190" width="12" height="11" rx="2" fill="#ed8000"/>
+              <rect x="457" y="190" width="12" height="11" rx="2" fill="#e23238"/>
+              <g fill="#0675d4">
+                <rect x="321" y="319" width="14" height="11" rx="2"/>
+                <rect x="219" y="377" width="12" height="8" rx="2"/>
+              </g>
+              <g fill="#078654">
+                <rect x="462" y="319" width="14" height="11" rx="2"/>
+                <rect x="538" y="376" width="12" height="8" rx="2"/>
+              </g>
+              <g class="titan-devices" text-anchor="middle">
+                <text x="82" y="214">Xbox</text>
+                <text x="400" y="100">Titan Two</text>
+                <text x="665" y="215">PC AimForge</text>
+                <text x="225" y="514">Seconde manette (facultative)</text>
+                <text x="544" y="514">Manette Xbox officielle</text>
+              </g>
+              <g class="titan-ports" text-anchor="middle">
+                <rect x="286" y="118" width="102" height="29" rx="6" fill="#964900"/>
+                <text x="337" y="139">OUTPUT</text>
+                <rect x="490" y="144" width="81" height="29" rx="6" fill="#ac222c"/>
+                <text x="530" y="165">PROG</text>
+                <rect x="175" y="315" width="104" height="29" rx="6" fill="#005fa8"/>
+                <text x="227" y="336">INPUT-A</text>
+                <rect x="518" y="315" width="104" height="29" rx="6" fill="#006641"/>
+                <text x="570" y="336">INPUT-B</text>
+              </g>
+            </svg>
+            <dl class="titan-key">
+              <div><dt>OUTPUT</dt><dd>Vers le port USB de la Xbox</dd></div>
+              <div><dt>PROG</dt><dd>Vers le PC avec AimForge</dd></div>
+              <div><dt>INPUT-A</dt><dd>Seconde manette compatible, si utilisée</dd></div>
+              <div><dt>INPUT-B</dt><dd>Manette Xbox officielle en USB</dd></div>
+            </dl>
+          </figure>
+          <p><a href="https://titantwodevice.com/pages/setup-guides">Documentation de branchement Titan Two</a></p>
+        </section>
+
+        <section id="depannage" class="guide-section">
+          <h2>Dépannage</h2>
+          <ul>
+            <li><strong>Le Titan Two ne s’affiche pas dans AimForge.</strong> Vérifie que le câble de données relie bien l’ordinateur au port <strong>PROG</strong>.</li>
+            <li><strong>La console ne répond pas à la manette.</strong> Vérifie le câble <strong>OUTPUT</strong>, la console choisie dans <strong>Sortie</strong> et le port utilisé par la manette ou l’adaptateur.</li>
+            <li><strong>La DualSense Edge est reconnue, mais les commandes posent problème dans NEXUS.</strong> Vérifie <a href="#edge-fix">Edge Fix</a> dans AimForge.</li>
+          </ul>
+          <a class="button button-primary" href="NEXUS_V11_site_interactif.html#/nexus/intro">Continuer vers le guide NEXUS</a>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/nexus.png" alt="" width="32" height="25"> NEXUS</a>
+      <span>Portail indépendant</span>
+    </div>
+  </footer>
+
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="search-header">
+      <h2 id="search-title">Rechercher dans le portail</h2>
+      <form method="dialog"><button class="close-search" type="submit" aria-label="Fermer la recherche">×</button></form>
+    </div>
+    <label class="sr-only" for="search-query">Sujet à rechercher</label>
+    <input id="search-query" type="search" placeholder="NEXUS, PS5, Xbox, Edge Fix…" autocomplete="off" autofocus>
+    <p class="search-status" role="status"></p>
+    <ul class="search-results" aria-label="Résultats"></ul>
+  </dialog>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a613763edab8a243',t:'MTc5NTgwNjkyOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a613763edab8a243',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

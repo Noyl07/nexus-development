@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111113">
+  <meta name="description" content="Le guide NEXUS et les branchements Titan Two, MAKCU et Elgato pour PS5 ou Xbox.">
+  <title>NEXUS — Guides et branchements</title>
+  <link rel="stylesheet" href="assets/home.css">
+  <script src="assets/search.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header" id="accueil">
+    <div class="container header-inner">
+      <a class="brand" href="#accueil" aria-label="NEXUS — Accueil">
+        <img class="brand-logo" src="assets/nexus.png" alt="" width="32" height="25"> NEXUS
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="NEXUS_V11_site_interactif.html#/nexus/intro">Guide</a>
+        <a href="#branchements">Branchements</a>
+      </nav>
+      <button class="search-trigger" type="button" data-open-search aria-label="Rechercher dans le portail" aria-haspopup="dialog" hidden>
+        <span class="search-icon" aria-hidden="true"></span><span>Rechercher</span><kbd>Ctrl K</kbd>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu" class="container">
+    <section class="hero nexus-hero" aria-labelledby="titre">
+      <div class="hero-copy">
+        <p class="eyebrow">Documentation en français</p>
+        <h1 id="titre">NEXUS</h1>
+        <p class="hero-description">Prends en main NEXUS dans AimForge et retrouve les branchements de ton Titan Two, MAKCU ou Elgato.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="NEXUS_V11_site_interactif.html#/nexus/intro">Ouvrir le guide NEXUS</a>
+          <a class="button button-secondary" href="#branchements">Voir les branchements</a>
+        </div>
+      </div>
+      <img class="nexus-hero-art" src="assets/nexus-accueil.png" alt="" width="1577" height="997">
+    </section>
+
+    <section class="section" id="branchements" aria-labelledby="titre-branchements">
+      <div class="section-heading"><h2 id="titre-branchements">Branchements par appareil</h2></div>
+      <div class="console-grid equipment-grid">
+        <a class="resource console-card" href="branchement.html">
+          <h3>Titan Two</h3>
+          <p>Branche le boîtier sur PS5 ou Xbox, choisis la sortie dans AimForge et règle Edge Fix si nécessaire.</p>
+          <span class="text-link">Voir les branchements Titan Two</span>
+        </a>
+        <a class="resource console-card" href="makcu.html">
+          <h3>MAKCU</h3>
+          <p>Choisis parmi quatre schémas pour PS5, Xbox ou un second PC.</p>
+          <span class="text-link">Voir les branchements MAKCU</span>
+        </a>
+        <a class="resource console-card" href="elgato.html">
+          <h3>Elgato 4K S et 4K X</h3>
+          <p>Relie la console, l’écran et le PC, règle le HDCP sur PS5 et vérifie l’image dans AimForge.</p>
+          <span class="text-link">Voir les branchements Elgato</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="ressources" aria-labelledby="titre-ressources">
+      <div class="section-heading"><h2 id="titre-ressources">Ressources de configuration</h2></div>
+      <div class="console-grid">
+        <a class="resource" href="branchement.html#preparation">
+          <span class="resource-type">Configuration Titan Two</span>
+          <h3>AimForge</h3>
+          <p>Choisis l’appareil et la sortie console, puis envoie les réglages vers le Titan Two.</p>
+        </a>
+        <a class="resource" href="elgato.html#aimforge-video">
+          <span class="resource-type">Capture vidéo</span>
+          <h3>Source vidéo dans AimForge</h3>
+          <p>Sélectionne l’Elgato et vérifie que l’image de la PS5 apparaît dans l’aperçu.</p>
+        </a>
+        <a class="resource" href="branchement.html#depannage">
+          <span class="resource-type">Aide</span>
+          <h3>Dépannage</h3>
+          <p>Retrouve les vérifications à faire si ton montage ne fonctionne pas comme prévu.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#accueil"><img class="brand-logo" src="assets/nexus.png" alt="" width="32" height="25"> NEXUS</a>
+      <span>Portail indépendant</span>
+    </div>
+  </footer>
+
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="search-header">
+      <h2 id="search-title">Rechercher dans le portail</h2>
+      <form method="dialog"><button class="close-search" type="submit" aria-label="Fermer la recherche">×</button></form>
+    </div>
+    <label class="sr-only" for="search-query">Sujet à rechercher</label>
+    <input id="search-query" type="search" placeholder="NEXUS, PS5, Xbox, Edge Fix…" autocomplete="off" autofocus>
+    <p class="search-status" role="status"></p>
+    <ul class="search-results" aria-label="Résultats"></ul>
+  </dialog>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a61376432937cb9d',t:'MTc5NTgwNjkzMA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a61376432937cb9d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

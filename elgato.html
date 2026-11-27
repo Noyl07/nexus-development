@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111113">
+  <meta name="description" content="Branchement Elgato 4K S et 4K X, réglage HDCP sur PS5 et aperçu dans AimForge.">
+  <title>Brancher l’Elgato 4K S ou 4K X — NEXUS</title>
+  <link rel="stylesheet" href="assets/home.css">
+  <link rel="stylesheet" href="assets/hardware-photos.css">
+  <script src="assets/search.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="NEXUS — Accueil"><img class="brand-logo" src="assets/nexus.png" alt="" width="32" height="25"> NEXUS</a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a href="NEXUS_V11_site_interactif.html#/nexus/intro">Guide</a>
+        <a href="index.html#branchements">Branchements</a>
+      </nav>
+      <button class="search-trigger" type="button" data-open-search aria-label="Rechercher dans le portail" aria-haspopup="dialog" hidden>
+        <span class="search-icon" aria-hidden="true"></span><span>Rechercher</span><kbd>Ctrl K</kbd>
+      </button>
+    </div>
+  </header>
+
+  <main class="container" id="contenu">
+    <div class="guide-heading">
+      <a class="breadcrumb" href="index.html#branchements">Tous les branchements</a>
+      <h1>Brancher l’<strong>Elgato</strong></h1>
+      <p>Relie ta console à la carte de capture, puis vérifie que l’image apparaît dans AimForge.</p>
+    </div>
+
+    <nav class="equipment-nav" aria-label="Guides par appareil">
+      <a href="branchement.html">Titan Two</a>
+      <a href="makcu.html">MAKCU</a>
+      <a href="elgato.html" aria-current="page">Elgato</a>
+    </nav>
+
+    <div class="guide-layout">
+      <nav class="guide-nav" aria-label="Sommaire du guide">
+        <a href="#hdcp-heading">HDCP sur PS5</a>
+        <a href="#schema-elgato">Schéma HDMI et USB</a>
+        <a href="#aimforge-video">Vidéo dans AimForge</a>
+      </nav>
+
+      <article class="guide-content" aria-label="Branchements par console">
+        <section id="capture" class="guide-section">
+          <h2>Brancher une carte de capture Elgato</h2>
+          <p>Le câblage est le même pour les <strong>Elgato 4K S</strong> et <strong>4K X</strong>. Prévois deux câbles HDMI pour relier la console à l’écran via le boîtier, et le câble USB fourni pour envoyer la vidéo au PC.</p>
+
+          <aside class="guide-note" aria-labelledby="hdcp-heading">
+            <h3 id="hdcp-heading">Sur PS5, désactive le HDCP avant de brancher la carte</h3>
+            <p>Le HDCP est activé par défaut sur PS5 et PS5 Pro. Laisse d’abord la console reliée directement à ton écran. Ouvre <strong>Paramètres › Système › HDMI</strong> et désactive <strong>Activer HDCP</strong>. Tu peux ensuite relier la console au boîtier pour capturer tes parties.</p>
+          </aside>
+
+          <figure class="titan-figure" id="schema-elgato">
+            <figcaption class="titan-caption">Branchement Elgato 4K S ou 4K X <span class="titan-setting">Boîtier illustré · 4K X</span></figcaption>
+            <svg class="titan-plan" viewBox="0 0 800 408" role="img" aria-labelledby="elgato-title elgato-description">
+              <title id="elgato-title">La PS5, l’écran et le PC reliés à l’Elgato</title>
+              <desc id="elgato-description">À gauche, le câble orange relie HDMI OUT de la PS5 à HDMI IN du boîtier. À droite, le câble bleu relie HDMI OUT du boîtier à HDMI IN de l’écran. En haut, le câble violet relie USB-C du boîtier à un port USB 3 du PC de capture.</desc>
+              <svg x="36" y="155" width="74" height="194" viewBox="767 223 182 475">
+                <image href="assets/reference-p5mate.png" width="1774" height="2107"/>
+              </svg>
+              <svg x="350" y="20" width="123" height="121" viewBox="607 64 396 390">
+                <image href="assets/reference-makcu-xbox.png" width="1536" height="1024"/>
+                <path d="M644 225v92q0 42 38 42h46q18 0 18 22v75" fill="none" stroke="#8650ad" stroke-width="18"/>
+                <rect x="629" y="178" width="30" height="55" rx="4" fill="#8650ad"/>
+              </svg>
+              <g fill="#202634">
+                <rect x="594" y="199" width="186" height="111" rx="5"/>
+                <image href="assets/ps5-accueil-officiel.jpg" x="598" y="203" width="178" height="100"/>
+                <path d="M680 310h14v17l31 5v4h-76v-4l31-5z"/>
+              </g>
+              <g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="#ed8000" d="M103 265 H157 Q171 265 171 250 V242 Q171 229 185 229 H311 Q326 229 326 244 V265"/>
+                <path stroke="#0675d4" d="M474 265 V244 Q474 229 489 229 H549 Q564 229 564 244 V250 Q564 265 579 265 H595"/>
+                <path stroke="#8650ad" d="M393 140 V157 Q393 166 397 172 Q400 178 400 187 V264"/>
+              </g>
+              <image href="assets/elgato-4k-x.webp" x="261" y="258" width="278" height="88"/>
+              <g fill="#ed8000">
+                <rect x="94" y="259" width="15" height="12" rx="2"/>
+                <rect x="319" y="255" width="14" height="10" rx="2"/>
+              </g>
+              <g fill="#0675d4">
+                <rect x="467" y="255" width="14" height="10" rx="2"/>
+                <rect x="583" y="259" width="13" height="12" rx="2"/>
+              </g>
+              <rect x="394" y="255" width="12" height="10" rx="2" fill="#8650ad"/>
+              <g class="titan-devices" text-anchor="middle">
+                <text x="73" y="377">PS5</text>
+                <text x="400" y="377">Elgato 4K X</text>
+                <text x="686" y="377">Écran de jeu</text>
+                <text x="560" y="76">PC de capture</text>
+              </g>
+              <g class="titan-ports" text-anchor="middle">
+                <rect x="213" y="190" width="100" height="29" rx="6" fill="#964900"/>
+                <text x="263" y="211">HDMI IN</text>
+                <rect x="469" y="190" width="115" height="29" rx="6" fill="#005fa8"/>
+                <text x="526" y="211">HDMI OUT</text>
+                <rect x="408" y="146" width="80" height="29" rx="6" fill="#693889"/>
+                <text x="448" y="167">USB-C</text>
+              </g>
+              <g fill="#455568" font-size="17" text-anchor="middle">
+                <text x="73" y="398">HDMI OUT</text>
+                <text x="686" y="398">HDMI IN</text>
+                <text x="560" y="100">USB 3</text>
+              </g>
+            </svg>
+            <dl class="titan-key">
+              <div><dt>HDMI IN</dt><dd>Sortie HDMI de la PS5 → entrée de l’Elgato</dd></div>
+              <div class="elgato-usb-key"><dt>USB-C</dt><dd>Port USB-C de l’Elgato → port USB 3 du PC</dd></div>
+              <div><dt>HDMI OUT</dt><dd>Sortie HDMI de l’Elgato → entrée HDMI de l’écran</dd></div>
+            </dl>
+          </figure>
+
+          <dl class="output-choices">
+            <div><dt><strong>Elgato 4K S</strong></dt><dd>Branche le câble sur un port USB à 5 Gbit/s ou plus.</dd></div>
+            <div><dt><strong>Elgato 4K X</strong></dt><dd>Utilise un port USB 3.2 Gen 2 à 10 Gbit/s pour profiter de tous les modes de capture. À 5 Gbit/s, certains modes sont limités.</dd></div>
+          </dl>
+          <p><strong>Sur Xbox</strong>, utilise le même câblage HDMI. Si l’image devient noire après l’utilisation d’une application vidéo, ferme l’application et relance un jeu. Redémarre la console si le signal reste protégé.</p>
+          <p><a href="https://help.elgato.com/hc/fr/articles/360040482032-HDCP-et-appareils-Elgato-Game-Capture">Guide HDCP d’Elgato</a> · <a href="https://help.elgato.com/hc/fr/articles/37196014096017-Elgato-Game-Capture-4K-S-Sp%C3%A9cifications-techniques">Fiche Elgato 4K S</a> · <a href="https://help.elgato.com/hc/fr/articles/23660104191117-Elgato-Game-Capture-4K-X-Configuration-PlayStation-5">Guide Elgato 4K X</a></p>
+          <p><a href="#aimforge-video">Configurer la source vidéo dans AimForge</a></p>
+        </section>
+
+        <section id="aimforge-video" class="guide-section">
+          <h2>Afficher l’image de la PS5 dans AimForge</h2>
+          <ol>
+            <li>Allume la PS5 et laisse-la sur son écran d’accueil. Vérifie que <a href="#schema-elgato">l’Elgato est reliée à la PS5 en HDMI et au PC en USB</a>.</li>
+            <li>Sur l’accueil d’AimForge, ouvre les réglages de capture depuis la zone d’aperçu. Le bouton s’appelle <strong>Configure capture settings</strong> dans l’interface anglaise.</li>
+            <li>Dans <strong>Capture › Source</strong>, commence par <strong>Console ou second PC, avec une carte de capture Elgato</strong>. Dans <strong>Périphérique</strong>, sélectionne <strong>Elgato 4K S</strong> ou <strong>Elgato 4K X</strong>, selon le boîtier branché. Pour le premier essai, choisis <strong>1920 × 1080 à 60 i/s</strong> si ce format est proposé.</li>
+            <li>Reviens à l’aperçu et clique sur <strong>Démarrer</strong> (<strong>Start</strong> en anglais). L’accueil de la PS5 doit apparaître dans AimForge. Déplace la sélection dans le menu de la PS5 et vérifie que le mouvement se voit aussi dans l’aperçu sur le PC.</li>
+          </ol>
+          <figure class="reference-diagram aimforge-video-figure">
+            <a class="aimforge-capture-entry" href="assets/aimforge-accueil-officiel.webp" target="_blank" rel="noopener" aria-label="Agrandir la capture officielle d’AimForge, dans un nouvel onglet">
+              <img src="assets/aimforge-accueil-officiel.webp" alt="Sur l’accueil d’AimForge, le bouton Configure capture settings se trouve au centre du panneau Preview. Le bouton Start se trouve en haut à droite du panneau." width="2000" height="1091" loading="lazy">
+            </a>
+            <figcaption>Ouvre les réglages de capture avec le bouton encadré dans l’aperçu. <a href="https://www.aimforge.co.uk/">Source AimForge</a></figcaption>
+          </figure>
+          <figure class="reference-diagram aimforge-video-figure">
+            <a class="aimforge-source-device" href="assets/aimforge-source-elgato.png" target="_blank" rel="noopener" aria-label="Agrandir la capture du menu Source, dans un nouvel onglet">
+              <img src="assets/aimforge-source-elgato.png" alt="Dans Capture, section Source, le champ Périphérique affiche Elgato 4K X. La capture montre le mode Media Foundation et la ligne Elgato est visible au-dessus." width="701" height="634" loading="lazy">
+            </a>
+            <figcaption>Le cadre indique où sélectionner le boîtier dans <strong>Périphérique</strong>. Cette capture montre une <strong>Elgato 4K X</strong> avec le backend <strong>Media Foundation</strong>.</figcaption>
+          </figure>
+          <figure class="reference-diagram aimforge-video-figure">
+            <a href="assets/ps5-accueil-officiel.jpg" target="_blank" rel="noopener" aria-label="Agrandir l’exemple d’écran d’accueil PS5, dans un nouvel onglet">
+              <img src="assets/ps5-accueil-officiel.jpg" alt="Exemple d’écran d’accueil PS5 avec les tuiles de jeux et le Centre Bienvenue." width="1024" height="576" loading="lazy">
+            </a>
+            <figcaption>Exemple du signal attendu dans l’aperçu, illustré par une capture de l’accueil PS5 publiée par PlayStation. <a href="https://blog.fr.playstation.com/2024/09/12/la-prochaine-mise-a-jour-du-systeme-ps5-proposera-un-centre-daccueil-la-fonction-partage-de-party-des-profils-audio-3d-personnalises-la-charge-adaptative-pour-les-manettes-et-bien-plus/">Source PlayStation</a></figcaption>
+          </figure>
+          <aside class="guide-note" aria-labelledby="capture-preview-help">
+            <h3 id="capture-preview-help">Si l’aperçu reste noir</h3>
+            <p><strong>La carte est absente de la liste.</strong> Rebranche-la directement sur un port USB 3 du PC avec son câble de données, puis relance AimForge.</p>
+            <p><strong>La carte est sélectionnée, mais l’image manque.</strong> Vérifie que la PS5 est allumée, que son câble arrive sur <strong>HDMI IN</strong> et que le HDCP est désactivé. Si OBS ou Elgato Studio utilise déjà la carte, ferme-le et relance la capture dans AimForge.</p>
+          </aside>
+          <p><a href="https://help.elgato.com/hc/fr/articles/360041857951-D%C3%A9pannage-Pas-de-signal">Dépannage Elgato</a></p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="index.html"><img class="brand-logo" src="assets/nexus.png" alt="" width="32" height="25"> NEXUS</a>
+      <span>Portail indépendant</span>
+    </div>
+  </footer>
+
+  <dialog class="search-dialog" aria-labelledby="search-title">
+    <div class="search-header">
+      <h2 id="search-title">Rechercher dans le portail</h2>
+      <form method="dialog"><button class="close-search" type="submit" aria-label="Fermer la recherche">×</button></form>
+    </div>
+    <label class="sr-only" for="search-query">Sujet à rechercher</label>
+    <input id="search-query" type="search" placeholder="NEXUS, PS5, Xbox, Edge Fix…" autocomplete="off" autofocus>
+    <p class="search-status" role="status"></p>
+    <ul class="search-results" aria-label="Résultats"></ul>
+  </dialog>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a61376401fcb549d',t:'MTc5NTgwNjkyOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a61376401fcb549d',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

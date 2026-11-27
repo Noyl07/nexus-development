@@ -1,0 +1,91 @@
+[data-hardware='frinkey'] {
+  --photo: url('frinkey-p5core.png');
+  --photo-ratio: .9142;
+  --photo-size: 100%;
+  --photo-position: center;
+}
+
+.wire-device[data-hardware='titan'], .map-device[data-hardware='titan'] {
+  --photo: url('reference-p5general.png');
+  --photo-ratio: 2.4000;
+  --photo-size: 208.130%;
+  --photo-position: 50.564% 19.706%;
+}
+
+.wire-device[data-hardware='ps5'], .map-device[data-hardware='ps5'], .capture-art[data-hardware='ps5'] {
+  --photo: url('reference-p5general.png');
+  --photo-ratio: 0.4060;
+  --photo-size: 846.281%;
+  --photo-position: 2.658% 29.688%;
+}
+
+.capture-art[data-hardware='capture-pc'] {
+  --photo: url('reference-makcu-ps5.png');
+  --photo-ratio: .948;
+  --photo-size: 416.260%;
+  --photo-position: 61.7% 8.1%;
+}
+
+.wire-device[data-hardware='dualsense'], .map-device[data-hardware='dualsense'] {
+  --photo: url('reference-zen.png');
+  --photo-ratio: 1.4161;
+  --photo-size: 543.128%;
+  --photo-position: 2.674% 86.250%;
+}
+
+.wire-device[data-hardware='p5general'] {
+  --photo: url('reference-p5general.png');
+  --photo-ratio: 0.5664;
+  --photo-size: 1600.000%;
+  --photo-position: 61.354% 66.432%;
+}
+
+.wire-device[data-hardware='pc'], .map-device[data-hardware='pc'] {
+  --photo: url('reference-p5mate.png');
+  --photo-ratio: 1.6241;
+  --photo-size: 821.296%;
+  --photo-position: 74.454% 63.222%;
+}
+
+.wire-device[data-hardware='p5mate'], .map-device[data-hardware='p5mate'] {
+  --photo: url('reference-p5mate.png');
+  --photo-ratio: 0.9803;
+  --photo-size: 444.612%;
+  --photo-position: 48.436% 49.176%;
+}
+
+
+.wire-device[data-hardware='zen'] {
+  --photo: url('reference-zen.png');
+  --photo-ratio: 0.9565;
+  --photo-size: 578.788%;
+  --photo-position: 31.435% 43.839%;
+}
+
+.wire-device[data-hardware='xbox'] {
+  --photo: url('reference-makcu-xbox.png');
+  --photo-ratio: 0.7971;
+  --photo-size: 403.150%;
+  --photo-position: 2.944% 24.542%;
+}
+
+.wire-device[data-hardware='xbox-pad'] {
+  --photo: url('reference-makcu-xbox.png');
+  --photo-ratio: 1.5064;
+  --photo-size: 433.898%;
+  --photo-position: 98.900% 30.292%;
+}
+
+.wire-device[data-hardware='makcu'] {
+  --photo: url('reference-makcu-xbox.png');
+  --photo-ratio: 2.6912;
+  --photo-size: 263.014%;
+  --photo-position: 53.887% 67.286%;
+}
+
+.wire-device[data-hardware='auth'] {
+  --photo: url('reference-makcu-ps5.png');
+  --photo-ratio: 2.9577;
+  --photo-size: 731.429%;
+  --photo-position: 8.899% 32.424%;
+}
